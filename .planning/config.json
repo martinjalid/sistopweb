@@ -1,0 +1,9 @@
+{
+  "version": "1.22.4",
+  "language": "es",
+  "runtime": "claude",
+  "profile": "default",
+  "research": "auto",
+  "verify": true,
+  "initialized": "2026-03-15"
+}
